@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOALIQ</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <header>
+
+        <nav>
+
+            <div class="logo">
+                <h1>GOAL<span>IQ</span></h1>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Quiz</a></li>
+            </ul>
+
+            <button class="start-btn">
+                Contact
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+                <h1>
+                    Think You Know <br>
+                    <span>Football?</span>
+                </h1>
+
+                <p>
+                    Challenge yourself with exciting football questions from
+                    La Liga, Champions League, World Cup and more.
+                </p>
+
+               <button class="hero-btn" id="start-quiz">
+                 Start Quiz
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    
+</section>
+
+<section class="quiz" id="quiz">
+
+    <div class="quiz-container">
+
+        <div class="quiz-header">
+
+            <h2>Question <span id="question-number">1</span> / 5</h2>
+
+            <p class="timer">
+                ⏱ 15s
+            </p>
+
+        </div>
+
+        <div class="question-box">
+
+            <h3 id="question">
+                Which club has won the most UEFA Champions League titles?
+            </h3>
+
+        </div>
+
+        <div class="answers">
+
+            <button class="answer-btn">Barcelona</button>
+            <button class="answer-btn"> Real Madrid</button>
+            <button class="answer-btn">Bayern Munich</button>
+            <button class="answer-btn">Liverpool</button>
+
+        </div>
+
+        <button class="next-btn">
+            Next Question
+        </button>
+
+    </div>
+
+</section>
+
+<section class="result" id="result">
+
+    <div class="result-container">
+
+        <h2>Quiz Completed! </h2>
+        <p>Your Score</p>
+        <h1 id="final-score">0 / 5</h1>
+        <button class="play-again-btn">
+            Play Again
+        </button>
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>GOAL<span>IQ</span></h2>
+    <p>
+        © 2026 GoalIQ. All Rights Reserved.
+    </p>
+
+</footer>
+<script src="./script.js"></script>
+</body>
+
+</html>
